@@ -2,121 +2,499 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>BSEB PREP Terms & Conditions</title>
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Terms of Service for BSEB PREP, including educational services, user accounts, acceptable use, subscriptions, Google Play Billing, cancellation and support." />
+  <meta name="robots" content="index, follow" />
+  <title>Terms of Service | BSEB PREP</title>
   <style>
+    :root {
+      --brand: #174ea6;
+      --brand-dark: #123b7a;
+      --page: #f3f6fb;
+      --surface: #ffffff;
+      --text: #202938;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --soft: #edf4ff;
+      --link: #1455b8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: 'Segoe UI', sans-serif;
-      background: #f4f6f8;
-      color: #222;
-      padding: 20px;
+      margin: 0;
+      padding: 28px 16px;
+      background: var(--page);
+      color: var(--text);
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.75;
+    }
+    .page {
+      max-width: 920px;
       margin: 0 auto;
-      max-width: 900px;
+      padding: 42px 48px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, .05);
     }
-
-    h1, h2, h3 {
-      color: #0d47a1;
+    header {
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
     }
-
+    .eyebrow {
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 8px 0;
+      color: var(--brand-dark);
+      font-size: clamp(29px, 5vw, 39px);
+      line-height: 1.2;
+    }
+    h2 {
+      margin: 34px 0 12px;
+      color: var(--brand-dark);
+      font-size: 21px;
+      line-height: 1.4;
+      scroll-margin-top: 18px;
+    }
+    h3 { margin: 22px 0 8px; color: #29476f; font-size: 17px; }
+    p { margin: 10px 0; }
+    ul { padding-left: 24px; }
+    li { margin: 0 0 8px; padding-left: 3px; }
+    a { color: var(--link); text-decoration: none; overflow-wrap: anywhere; }
+    a:hover { text-decoration: underline; }
+    .updated { color: var(--muted); font-size: 14px; }
+    .callout {
+      margin: 18px 0;
+      padding: 15px 18px;
+      border-left: 4px solid var(--brand);
+      border-radius: 7px;
+      background: var(--soft);
+    }
+    .contact {
+      margin-top: 14px;
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #fafcff;
+    }
+    .contact p { margin: 5px 0; }
     footer {
-      margin-top: 40px;
-      font-size: 14px;
-      color: #777;
+      margin-top: 42px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
       text-align: center;
     }
-
-    .external-link {
-      color: #0645AD;
-      text-decoration: underline;
+    @media (max-width: 650px) {
+      body { padding: 12px; }
+      .page { padding: 25px 19px; border-radius: 12px; }
+      h2 { font-size: 19px; }
     }
   </style>
 </head>
-
 <body>
+  <main class="page">
+    <header>
+      <div class="eyebrow">BSEB PREP</div>
+      <h1>Terms of Service</h1>
+      <p class="updated">Effective date: November 4, 2026<br />Last updated: November 4, 2026</p>
+    </header>
 
-  <section>
-    <h1>Terms &amp; Conditions</h1>
+    <section id="acceptance">
+      <h2>1. Acceptance of These Terms</h2>
+      <p>
+        Welcome to BSEB PREP ("BSEB PREP", "we", "us", "our" or the
+        "App"). These Terms of Service govern your access to and use of
+        the BSEB PREP mobile application and its related educational
+        services.
+      </p>
+      <p>
+        By creating an account, accessing or using the App, you agree to
+        these Terms and our <a href="https://bsebprep.github.io/privacy-policy.html">Privacy Policy</a>.
+        If you do not agree, do not use the App.
+      </p>
+    </section>
 
-    <p><em>Last updated: July 13, 2025</em></p>
+    <section id="about">
+      <h2>2. About BSEB PREP</h2>
+      <p>
+        BSEB PREP is an independently operated educational application
+        intended to support students through study materials, practice
+        questions, quizzes and other learning features.
+      </p>
+      <p>
+        BSEB PREP is not an official application of, and is not affiliated
+        with or endorsed by, the Bihar School Examination Board (BSEB).
+        References to BSEB, SCERT, examinations, syllabuses or educational
+        institutions are for identification and educational context only.
+      </p>
+    </section>
 
-    <h3>1. Acceptance of Terms</h3>
-    <p>
-      By using the BSEB PREP app, you agree to be bound by these Terms and
-      Conditions, including our Privacy Policy.
-    </p>
+    <section id="eligibility">
+      <h2>3. Eligibility and Student Users</h2>
+      <p>
+        BSEB PREP is intended for school students, including students in
+        Grades 9–12. Under our stated age policy, children under 10 years
+        of age are not permitted to create or use an account.
+      </p>
+      <p>
+        Users who are minors under applicable law should use the App with
+        the involvement of a parent or legal guardian where required.
+        Parents and guardians are encouraged to supervise minors' use of
+        the App and review the Privacy Policy.
+      </p>
+    </section>
 
-    <h3>2. User Conduct</h3>
-    <p>
-      You agree to use the app only for lawful educational purposes.
-      Any misuse, such as cheating, spamming, or exploiting the app’s
-      systems, may result in suspension.
-    </p>
+    <section id="accounts">
+      <h2>4. User Accounts and Security</h2>
+      <p>
+        Some features require an account. You agree to provide accurate
+        information, keep your sign-in credentials confidential, use your
+        account lawfully and notify us if you become aware of suspected
+        unauthorised access.
+      </p>
+      <p>
+        You must not impersonate another person, create fraudulent
+        accounts, misuse another user's account or attempt to obtain
+        unauthorised access to the App or its systems.
+      </p>
+    </section>
 
-    <h3>3. Intellectual Property</h3>
-    <p>
-      All app content, including UI, design, logos, and code, is the property
-      of BSEB PREP unless otherwise noted.
-      Some study materials are sourced from SCERT Bihar (© 2020) and are
-      licensed under
-      <a
-        class="external-link"
-        href="https://creativecommons.org/licenses/by/4.0/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Creative Commons CC BY 4.0
-      </a>.
-      Modifications and translations have been made by Intangible Network.
-    </p>
+    <section id="services">
+      <h2>5. Educational Services and Content</h2>
+      <p>BSEB PREP may provide features including:</p>
+      <ul>
+        <li>Study notes and educational materials.</li>
+        <li>Chapter-wise multiple-choice questions and practice tests.</li>
+        <li>Previous-year questions and examination-preparation resources.</li>
+        <li>Quizzes, battle quizzes and other interactive learning activities.</li>
+        <li>Learning progress, scores, points and leaderboards.</li>
+        <li>Mentoring, premium materials and other features where offered.</li>
+      </ul>
+      <p>
+        Feature availability may vary by app version, account, class,
+        subscription plan, device or technical conditions.
+      </p>
+      <p>
+        Educational materials are provided for learning and examination
+        preparation. We make reasonable efforts to maintain useful and
+        accurate content, but questions, answers, explanations or materials
+        may contain errors or omissions. You should verify important
+        examination dates, syllabuses, eligibility rules and official
+        instructions with the relevant examination authority and prescribed
+        educational sources.
+      </p>
+      <p>
+        BSEB PREP does not guarantee examination results, marks, admission,
+        rankings, employment or any other academic outcome.
+      </p>
+    </section>
 
-    <h3>4. Disclaimer</h3>
-    <p>
-      BSEB PREP is not officially affiliated with Bihar School Examination
-      Board (BSEB). Content inspired or sourced from BSEB/SCERT materials is
-      provided strictly for academic support under CC BY 4.0 licensing.
-    </p>
+    <section id="conduct">
+      <h2>6. Acceptable Use</h2>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Cheat, manipulate quiz scores or exploit leaderboard systems.</li>
+        <li>Use bots, scripts or unauthorised automated access.</li>
+        <li>Interfere with the App, its servers, databases or security.</li>
+        <li>Access another user's account or private information without permission.</li>
+        <li>Upload unlawful, abusive, misleading or harmful content.</li>
+        <li>Spam, harass, threaten or impersonate other users.</li>
+        <li>Copy, redistribute or commercially exploit protected material without permission or a valid legal basis.</li>
+        <li>Reverse engineer or interfere with the App except where applicable law permits.</li>
+      </ul>
+      <p>
+        We may take reasonable action to address misuse, including removing
+        content, restricting a feature or suspending an account, subject to
+        applicable law and any required notice or review.
+      </p>
+    </section>
 
-    <h3>5. Limitation of Liability</h3>
-    <p>
-      We are not liable for any direct or indirect losses resulting from the
-      use of the app. All features are provided “as is.”
-    </p>
+    <section id="competitions">
+      <h2>7. Quizzes, Battles and Leaderboards</h2>
+      <p>
+        Quizzes, battle activities, points and leaderboards are provided
+        for educational engagement and competition. Scores and rankings
+        may depend on answers, time, scoring rules, eligibility and the
+        operation of the relevant feature.
+      </p>
+      <p>
+        You must not manipulate results or interfere with fair participation.
+        We may correct scores, remove fraudulent entries or restrict
+        participation where reasonably necessary to protect the integrity
+        of the feature.
+      </p>
+      <p>
+        Display names, profile images, scores or rankings may be visible to
+        other users where leaderboard or competitive features are enabled,
+        as explained in the Privacy Policy.
+      </p>
+    </section>
 
-    <h3>6. Modifications</h3>
-    <p>
-      We reserve the right to update these terms at any time.
-      Continued use after changes implies acceptance.
-    </p>
+    <section id="intellectual-property">
+      <h2>8. Intellectual Property and Third-Party Educational Material</h2>
+      <p>
+        Unless otherwise stated, the BSEB PREP app software, interface,
+        branding, original design and original content are owned by or
+        licensed to BSEB PREP. These Terms do not transfer ownership of
+        those materials to you.
+      </p>
+      <p>
+        Certain educational materials may be sourced from or adapted from
+        third-party educational resources. Where a particular material is
+        identified as being licensed under Creative Commons Attribution
+        4.0 International (CC BY 4.0), that material is subject to the
+        applicable licence and attribution requirements.
+      </p>
+      <p>
+        The CC BY 4.0 licence is available at
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a>.
+        Any attribution to SCERT Bihar applies only to materials for which
+        that source and licence have been verified and identified.
+      </p>
+      <p>
+        You may not reproduce, sell or redistribute BSEB PREP's original
+        protected materials without permission, except where permitted by
+        law or an applicable licence.
+      </p>
+    </section>
 
-    <h3>7. Contact</h3>
-    <p>
-      For any questions, please contact us at
-      <strong>bsebprep@hotmail.com</strong>.
-    </p>
-  </section>
+    <section id="advertising">
+      <h2>9. Advertising and Third-Party Services</h2>
+      <p>
+        BSEB PREP may display advertisements supplied by third-party
+        advertising providers. Those providers may process certain device,
+        technical, advertising and usage information in accordance with
+        the Privacy Policy and their own privacy terms.
+      </p>
+      <p>
+        Links or advertisements for third-party products and services do
+        not necessarily represent an endorsement by BSEB PREP. Your use
+        of a third-party service may be subject to that provider's terms
+        and policies.
+      </p>
+    </section>
 
-  <footer>
-    © 2025 BSEB PREP. All rights reserved.<br>
+    <section id="subscriptions">
+      <h2>10. Premium Features and Subscriptions</h2>
+      <p>
+        BSEB PREP may offer free features and paid digital features or
+        subscription plans. Digital purchases and subscriptions made
+        through the Android version of BSEB PREP are processed using
+        Google Play Billing, subject to applicable Google Play requirements.
+      </p>
+      <p>
+        Before completing a purchase, Google Play displays the applicable
+        product, price, billing period and other purchase terms. The exact
+        price, currency, subscription duration, renewal frequency, trial
+        or introductory offer (if any), and premium benefits are those
+        presented in the Google Play purchase flow at the time of purchase.
+      </p>
+      <h3>10.1 Automatic renewal</h3>
+      <p>
+        If a subscription is identified as automatically renewing in the
+        Google Play purchase flow, it renews according to the terms shown
+        by Google Play unless cancelled before the applicable renewal.
+        Google Play may charge the payment method associated with your
+        Google Play account.
+      </p>
+      <h3>10.2 Premium access</h3>
+      <p>
+        Premium access is linked to a valid purchase or subscription status.
+        We may verify purchases with Google Play before activating or
+        restoring access. Access may end or change when a subscription
+        expires, is refunded, revoked or otherwise becomes invalid, subject
+        to the purchase terms and applicable consumer rights.
+      </p>
+    </section>
 
-    Some study materials sourced from SCERT Bihar (© 2020), licensed under
-    <a
-      class="external-link"
-      href="https://creativecommons.org/licenses/by/4.0/"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      CC BY 4.0
-    </a>.
-    <br>
+    <section id="cancellation">
+      <h2>11. Subscription Cancellation and Refunds</h2>
+      <h3>11.1 Cancellation</h3>
+      <p>
+        You can manage or cancel a subscription purchased through Google
+        Play from your Google Play account:
+        <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener noreferrer">Manage Google Play subscriptions</a>.
+      </p>
+      <p>
+        Uninstalling BSEB PREP, logging out or deleting a BSEB PREP account
+        does not automatically cancel a Google Play subscription. Unless
+        the purchase terms state otherwise, cancellation generally stops
+        future renewals while access continues until the end of the paid
+        subscription period.
+      </p>
+      <h3>11.2 Refunds</h3>
+      <p>
+        Refund requests for purchases made through Google Play are handled
+        under the applicable Google Play refund process and policies:
+        <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer">Google Play refund information</a>.
+      </p>
+      <p>
+        Nothing in these Terms excludes a refund, cancellation or other
+        consumer right that cannot legally be excluded under applicable law.
+      </p>
+    </section>
 
-    BSEB PREP is an independent student-support initiative and is not
-    officially affiliated with or endorsed by the Bihar School Examination
-    Board (BSEB).
-    <br>
+    <section id="payments">
+      <h2>12. Payments and Purchase Support</h2>
+      <p>
+        Google Play processes payments made through Google Play Billing.
+        Payment-method problems, declined transactions and billing disputes
+        may need to be handled through the user's Google Play account or
+        Google Play support.
+      </p>
+      <p>
+        BSEB PREP may assist with purchase verification, subscription
+        activation and restoration of eligible premium access. Do not send
+        passwords, OTPs, full card numbers or banking credentials to BSEB
+        PREP support.
+      </p>
+    </section>
 
-    Powered by <strong>INTANGIBLE NETWORK</strong>.
-  </footer>
+    <section id="account-deletion">
+      <h2>13. Account Deletion and Suspension</h2>
+      <p>
+        You may request deletion of your BSEB PREP account and associated
+        personal information using the process described in our
+        <a href="https://bsebprep.github.io/privacy-policy.html#account-deletion">Privacy Policy - Account and Data Deletion</a>.
+      </p>
+      <p>
+        Users who cannot access the App may submit a deletion request by
+        emailing <a href="mailto:bsebprep@hotmail.com?subject=Account%20Deletion%20Request%20-%20BSEB%20PREP">bsebprep@hotmail.com</a>.
+        A request may require reasonable verification of account ownership.
+      </p>
+      <p>
+        Account deletion does not automatically cancel a subscription
+        purchased through Google Play. You must separately cancel an
+        active subscription through Google Play.
+      </p>
+      <p>
+        We may suspend or restrict access when reasonably necessary to
+        address fraud, security threats, unlawful conduct or serious
+        violations of these Terms, subject to applicable law and any
+        required notice or review.
+      </p>
+    </section>
 
+    <section id="availability">
+      <h2>14. Availability and Changes to the App</h2>
+      <p>
+        We may update, improve, modify or discontinue features to maintain,
+        secure or improve BSEB PREP. We aim to keep the service available,
+        but do not guarantee uninterrupted access or compatibility with
+        every device, operating system or network.
+      </p>
+      <p>
+        Temporary interruptions may occur due to maintenance, technical
+        faults, network problems, third-party outages or circumstances
+        outside our reasonable control.
+      </p>
+    </section>
+
+    <section id="disclaimer">
+      <h2>15. Educational Disclaimer</h2>
+      <p>
+        BSEB PREP is an independent student-support initiative. It is not
+        the Bihar School Examination Board and is not officially affiliated
+        with or endorsed by BSEB.
+      </p>
+      <p>
+        Examination dates, syllabuses, eligibility conditions, results and
+        official requirements may change. Users should verify important
+        information through the relevant official authority.
+      </p>
+    </section>
+
+    <section id="liability">
+      <h2>16. Warranties and Limitation of Liability</h2>
+      <p>
+        We make reasonable efforts to maintain the availability and quality
+        of BSEB PREP. However, to the extent permitted by applicable law,
+        we do not warrant that the App will always be uninterrupted,
+        error-free, completely accurate or compatible with every device.
+      </p>
+      <p>
+        To the extent permitted by applicable law, we are not responsible
+        for losses arising from events outside our reasonable control,
+        misuse of the App, unauthorised access caused by a user's failure
+        to protect account credentials, or reliance on educational
+        information without checking official sources.
+      </p>
+      <p>
+        Nothing in these Terms excludes or restricts any liability,
+        consumer right or remedy that cannot lawfully be excluded or
+        restricted. Where applicable law provides a mandatory remedy,
+        that remedy remains available.
+      </p>
+    </section>
+
+    <section id="privacy">
+      <h2>17. Privacy</h2>
+      <p>
+        Our collection, use, storage and sharing of personal information
+        are explained in our
+        <a href="https://bsebprep.github.io/privacy-policy.html">Privacy Policy</a>.
+        By using BSEB PREP, you acknowledge that your information may be
+        processed as described there, subject to any consent required
+        by applicable law.
+      </p>
+    </section>
+
+    <section id="consumer-rights">
+      <h2>18. Consumer Rights and Complaints</h2>
+      <p>
+        These Terms operate alongside applicable consumer protection and
+        data protection laws. Nothing in these Terms is intended to waive,
+        exclude or reduce a consumer right or legal protection that cannot
+        lawfully be waived, excluded or reduced.
+      </p>
+      <p>
+        For complaints, support requests, purchase verification issues or
+        other concerns about the App, contact us using the details in
+        Section 20.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2>19. Changes to These Terms</h2>
+      <p>
+        We may revise these Terms to reflect changes to BSEB PREP, its
+        features, subscription plans, service providers or applicable law.
+        The latest version will be published on this page with a revised
+        effective or last-updated date. Where required by law, we will
+        provide additional notice or seek acceptance before a material
+        change takes effect.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>20. Contact</h2>
+      <p>
+        For questions about these Terms, subscriptions, purchases, account
+        access or complaints, contact BSEB PREP:
+      </p>
+      <div class="contact">
+        <p><strong>Application:</strong> BSEB PREP</p>
+        <p><strong>Email:</strong> <a href="mailto:bsebprep@hotmail.com">bsebprep@hotmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 BSEB PREP. All rights reserved.</p>
+      <p>
+        BSEB PREP is an independent educational initiative and is not
+        officially affiliated with or endorsed by the Bihar School
+        Examination Board (BSEB).
+      </p>
+      <p><a href="https://bsebprep.github.io/privacy-policy.html">Privacy Policy</a></p>
+    </footer>
+  </main>
 </body>
 </html>
